@@ -312,7 +312,7 @@ const ProjectModalContainer = forwardRef((props, ref) => {
         <ProjectModalRender
           img={'https://pleyr.com/default_meta.jpg?v=20251006'}
           tittle={'Pleyr (AthletiFi) · Professional work'}
-          description={'A social platform where youth athletes build player profiles, clip highlights from their team video vault, and share trading-card style Pleyr Cards. I contributed to the Highlight Clipper, Digital Player Cards, the Athlete-First Feed and the streaks and badges layer, using Next.js and TypeScript, plus the AWS S3 setup for match videos. Code is private.'}
+          description={'A social platform where youth athletes build player profiles, clip highlights from their team video vault, and share trading-card style Pleyr Cards. I work across the frontend with Next.js, TypeScript and Tailwind CSS, building UI from Figma designs, and on the AWS S3 setup for match videos. I have contributed to parts of the Highlight Clipper, Digital Player Cards and the Athlete-First Feed. Right now I am building a shared team picker for onboarding that lets coaches and players select multiple teams. Code is private.'}
           appButton={
             <Button
               variant='light'
