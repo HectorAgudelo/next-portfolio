@@ -326,11 +326,6 @@ const ProjectModalContainer = forwardRef((props, ref) => {
           }
         />
         <ProjectModalRender
-          img={'/flowfit.png'}
-          tittle={'FlowFit · React Native app (in progress)'}
-          description={'A mobile workout app that suggests equivalent exercise swaps when a machine is busy. I am the sole developer, working with a product owner. Built so far: Expo + TypeScript setup, a token-based design system, and 11 reusable UI components, including an animated rest timer. Code is private; screens shown are from the app designs.'}
-        />
-        <ProjectModalRender
           img={'/handyWork.png'}
           tittle={'Handy Work · Chingu team project'}
           description={'A full-stack app that connects people with local service providers. Built with a remote Chingu team in a six-week sprint. I worked on authenticated user profiles and the negotiation flow between consumers and suppliers.'}

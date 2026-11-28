@@ -156,7 +156,7 @@ const About = forwardRef((props, ref) => {
               fontSizeMobileM='15px'
               fontSizeMobileS='15px'
             >
-              I am a frontend engineer with about three years of startup and remote team experience. At Pleyr (AthletiFi), I work on a video-centric social platform for youth athletes with Next.js and TypeScript, and on the AWS S3 setup behind its match videos. I also build FlowFit, a React Native fitness app, and work with remote teams through Chingu.
+              I am a frontend engineer with about three years of startup and remote team experience. At Pleyr (AthletiFi), I work on a video-centric social platform for youth athletes with Next.js and TypeScript, and on the AWS S3 setup behind its match videos. I have also worked with remote teams through Chingu.
               <br />
               <br />
               Before software, I worked in food and hospitality, taking care of over a hundred guests a day. That taught me attention to detail, teamwork, and to always think about the person on the other side. I bring the same mindset to the products I build.
