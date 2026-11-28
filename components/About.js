@@ -13,7 +13,6 @@ import {
   SiJavascript,
   SiTypescript,
   SiNextdotjs,
-  SiExpo,
   SiTailwindcss,
   SiStyledcomponents,
   SiNodedotjs,
@@ -25,8 +24,6 @@ const skills = [
   { icon: SiJavascript, label: 'JavaScript' },
   { icon: SiReact, label: 'React' },
   { icon: SiNextdotjs, label: 'Next.js' },
-  { icon: SiReact, label: 'React Native' },
-  { icon: SiExpo, label: 'Expo' },
   { icon: SiHtml5, label: 'HTML' },
   { icon: SiCss3, label: 'CSS' },
   { icon: SiTailwindcss, label: 'Tailwind CSS' },
@@ -94,7 +91,7 @@ const About = forwardRef((props, ref) => {
             marginLaptopL='0px 200px 0px 200px'
             marginDesktopL='0px 300px 0px 300px'
           >
-            I build web and mobile apps with React, Next.js, React Native and TypeScript.
+            I build web apps with React, Next.js and TypeScript.
           </Text>
         </Section>
         <Section

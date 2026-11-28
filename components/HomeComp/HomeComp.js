@@ -50,7 +50,7 @@ const HomeComp = forwardRef((props, ref) => {
          marginLaptopL='4px 200px'
          marginDesktopL='4px 400px'
         >
-          Frontend Software Engineer · React, React Native, TypeScript
+          Frontend Software Engineer · React, Next.js, TypeScript
         </TextHome>
         <ContainerStyle
           display='flex'
